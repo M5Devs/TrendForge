@@ -3,7 +3,7 @@
 > Open-source X/Twitter trend engineering toolkit — Arabic & English  
 > أداة أوبن سورس لصناعة الترندات على X — عربي وإنجليزي
 
-**By M5Develop · GPL v3**
+**By M5 Dev · GPL v3**
 
 ---
 
