@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrendForge — M5Develop</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.x/dist/tabler-icons.min.css" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --font-sans: system-ui, -apple-system, sans-serif;
+      --font-voice: Georgia, serif;
+      --font-mono: 'Courier New', monospace;
+      --radius: 8px;
+      --surface-0: #f0eeea;
+      --surface-1: #f8f7f5;
+      --surface-2: #ffffff;
+      --text-primary: #1a1a18;
+      --text-secondary: #5f5e5a;
+      --text-muted: #9e9c97;
+      --border: rgba(0,0,0,0.10);
+      --border-strong: rgba(0,0,0,0.18);
+      --bg-accent: #e6f1fb;
+      --border-accent: #85b7eb;
+      --text-accent: #185fa5;
+      --fill-accent: #378add;
+      --fill-accent-hover: #185fa5;
+      --on-accent: #ffffff;
+      --bg-success: #eaf3de;
+      --text-success: #3b6d11;
+      --fill-success: #639922;
+      --bg-warning: #faeeda;
+      --text-warning: #854f0b;
+      --fill-warning: #ba7517;
+      --border-warning: #ef9f27;
+      --bg-danger: #fcebeb;
+      --text-danger: #a32d2d;
+      --fill-danger: #e24b4a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --surface-0: #1a1a18;
+        --surface-1: #232320;
+        --surface-2: #2c2c2a;
+        --text-primary: #f0eeea;
+        --text-secondary: #b4b2a9;
+        --text-muted: #5f5e5a;
+        --border: rgba(255,255,255,0.10);
+        --border-strong: rgba(255,255,255,0.18);
+        --bg-accent: #0c447c;
+        --border-accent: #378add;
+        --text-accent: #85b7eb;
+        --fill-accent: #378add;
+        --on-accent: #ffffff;
+        --bg-success: #173404;
+        --text-success: #97c459;
+        --fill-success: #639922;
+        --bg-warning: #412402;
+        --text-warning: #ef9f27;
+        --fill-warning: #ba7517;
+        --border-warning: #633806;
+        --bg-danger: #501313;
+        --text-danger: #f09595;
+        --fill-danger: #e24b4a;
+      }
+    }
+    body {
+      background: var(--surface-0);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      min-height: 100vh;
+    }
+    input[type=text], select, textarea {
+      background: var(--surface-2);
+      border: 0.5px solid var(--border-strong);
+      border-radius: var(--radius);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      height: 36px;
+      padding: 0 10px;
+      outline: none;
+      width: 100%;
+      transition: border-color 0.15s;
+    }
+    input[type=text]:focus, select:focus { border-color: var(--fill-accent); box-shadow: 0 0 0 2px var(--bg-accent); }
+    input[type=range] {
+      accent-color: var(--fill-accent);
+      cursor: pointer;
+    }
+    select { cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
