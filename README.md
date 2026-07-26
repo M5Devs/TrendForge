@@ -70,5 +70,5 @@ score = curiosity_gap   × 0.30
 
 ## License
 
-GPL v3 — M5Develop  
+GPL v3 — M5 Dev
 Free to use, modify, and distribute. Keep it open source. 🇪🇬
